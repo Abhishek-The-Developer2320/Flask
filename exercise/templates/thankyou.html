@@ -1,0 +1,21 @@
+{% extends 'base.html'%}
+{% block content %}
+<div class="jumbotron">
+    <p>Lets check your username</p>
+    {% if f==1 and g==1 and h==1 %}
+        <p>Your username passed all checks</p>
+    {% else %}
+    <ul>
+        {% if f==0 %}
+            <li>You did not use uppercase</li>
+        {% endif %}
+        {% if g==0 %}
+            <li>You did not use lowecase</li>
+         {% endif %}
+        {% if h==0 %}
+            <li>You did not use number</li>
+         {% endif %}
+    </ul>
+    {% endif %}
+</div>
+{% endblock %}
